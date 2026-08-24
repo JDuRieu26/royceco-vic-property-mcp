@@ -1,0 +1,9 @@
+name = "royceco-vic-property"
+main = "src/index.js"
+compatibility_date = "2026-08-01"
+
+# No secrets, no bindings, no storage. Every upstream service is public and
+# keyless, so there is nothing here to leak and nothing to rotate.
+
+[observability]
+enabled = true
