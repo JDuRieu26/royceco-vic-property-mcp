@@ -1,0 +1,18 @@
+{
+  "name": "royceco-vic-property-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RoyceCo MCP connector for free, open Victorian government property and planning data",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/smoke.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "engines": { "node": ">=20" }
+}
